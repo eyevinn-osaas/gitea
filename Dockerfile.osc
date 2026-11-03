@@ -3,7 +3,7 @@
 
 FROM docker.io/library/alpine:3.23
 
-ARG GITEA_VERSION=1.25.4
+ARG GITEA_VERSION=28.3.0
 
 ENV PORT=3000
 ENV USER=git
