@@ -16,7 +16,7 @@ var (
 )
 
 // Format supports specifying and parsing an output format for 'git
-// for-each-ref'. See See git-for-each-ref(1) for available fields.
+// for-each-ref'. See git-for-each-ref(1) for available fields.
 type Format struct {
 	// fieldNames hold %(fieldname)s to be passed to the '--format' flag of
 	// for-each-ref. See git-for-each-ref(1) for available fields.
@@ -72,7 +72,7 @@ func (f Format) Parser(r io.Reader) *Parser {
 	return NewParser(r, f)
 }
 
-// hexEscaped produces hex-escpaed characters from a string. For example, "\n\0"
+// hexEscaped produces hex-escaped characters from a string. For example, "\n\0"
 // would turn into "%0a%00".
 func (f Format) hexEscaped(delim []byte) string {
 	var escaped strings.Builder
